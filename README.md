@@ -1,4 +1,4 @@
-Hi there! I'm [Your Name or Alias] 👋
+Hi there! I'm Gaël 👋
 
 I'm a young creator passionate about building things in the digital world—from websites and video games to video and audio editing. I currently combine AI tools with my own coding journey to bring my ideas to life.
 
