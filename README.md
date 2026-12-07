@@ -1,22 +1,24 @@
-# Hey there! 👋
+Hi there! I'm [Your Name or Alias] 👋
 
-I'm a developer, and video and sound editor passionate about building things that actually work—from backend logic and data pipelines to interactive web apps and 3D experiences.
+I'm a young creator passionate about building things in the digital world—from websites and video games to video and audio editing. I currently combine AI tools with my own coding journey to bring my ideas to life.
 
-### 🚀 What I'm Building
-* **[OnToquen](https://ontoquen.gt.tc)** — Live music and concert discovery platform across the Catalan-speaking territories, featuring user accounts, territory maps, and live alerts.
-* **[Gigtrak](https://gigtrak.site.je)** — Global artist and live concert tracker available in 6 languages with worldwide trending charts.
-* **[FreeTuneRadio](https://freetuneradio.netlify.app)** — Clean, fast online radio streaming web app with genre filtering, favorites, and listening history.
-* **3D Games & Interactive Experiments** — Prototyping game mechanics, logic systems, and 3D environments.
+🚀 Featured Projects
 
-### 🛠️ Tech & Tools I Use
-* **Development:** HTML5, CSS3, JavaScript (ES6+), Node.js, REST APIs, JSON
-* **Systems & Workflow:** Windows Power User, Linux (VirtualBox / Ubuntu), Git & GitHub, AI-Assisted Development
-* **Creative & 3D:** Video Editing, 3D Game Development
+• Gigtrak: A platform to discover artists and upcoming live concerts worldwide.
+• OnToquen: A live music guide and map featuring concerts, venues, and local festivals across the Catalan-speaking regions.
+• FreeTuneRadio: An online global radio experience featuring live stations across all music genres.
 
-### 🎯 Currently Focusing On
-* Deepening my **Backend & Database** skills (APIs, authentication, real-time data).
-* Writing cleaner, modular JavaScript from scratch.
-* Documenting my dev journey through **edited devlog videos**.
+🛠️ Tools & Technologies
 
----
-*Always building, breaking things, and learning how to fix them.* ⚡
+• Web & Game Dev: HTML, CSS, JavaScript, AI-assisted development.
+• Video & Audio Editing: CapCut (PC), OpenShot, Shotcut, and basic sound editing.
+• Operating Systems: Windows, Linux, and macOS.
+
+🌱 What I'm currently working on
+
+• Deepening my knowledge of core web development (HTML, CSS, and JS) to master coding from scratch.
+• Experimenting with new game dev projects and leveling up my multimedia editing skills.
+
+📫 Connect with me
+
+• Check out my repositories right here on GitHub or try my live web apps using the links above!
