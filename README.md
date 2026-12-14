@@ -11,7 +11,7 @@ Here are some of the live web apps I've built as personal side projects:
 * 🎵 **[Gigtrak](https://gigtrak.site.je)** — A global platform to discover artists and track upcoming live concerts worldwide.
 * 📍 **[OnToquen](https://ontoquen.gt.tc)** — A live music guide, radar, and interactive map featuring concerts, venues, and local festivals across the Catalan-speaking regions.
 * 📻 **[FreeTuneRadio](https://freetuneradio.netlify.app)** — An online global radio experience featuring live stations across all music genres (Pop, Rock, Jazz, Electronic, and more).
-* *...and more experiments in my repositories!*
+* *...and more projects in my repositories!*
 
 ---
 
