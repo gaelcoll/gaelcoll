@@ -1,24 +1,40 @@
-Hi there! I'm Gaël 👋
+# Hi there! I'm Gaël 👋
 
-I'm a young creator passionate about building things in the digital world—from websites and video games to video and audio editing. I currently combine AI tools with my own coding journey to bring my ideas to life.
+I'm a digital creator passionate about building things in my free time—from websites and video games to video and audio editing. What started as a fun hobby has turned into a creative playground where I combine AI tools with my own coding journey to bring ideas to life.
 
-🚀 Featured Projects
+---
 
-• Gigtrak: A platform to discover artists and upcoming live concerts worldwide.
-• OnToquen: A live music guide and map featuring concerts, venues, and local festivals across the Catalan-speaking regions.
-• FreeTuneRadio: An online global radio experience featuring live stations across all music genres.
+### 🚀 Featured Projects
 
-🛠️ Tools & Technologies
+Here are some of the live web apps I've built as personal side projects:
 
-• Web & Game Dev: HTML, CSS, JavaScript, AI-assisted development.
-• Video & Audio Editing: CapCut (PC), OpenShot, Shotcut, and basic sound editing.
-• Operating Systems: Windows, Linux, and macOS.
+* 🎵 **[Gigtrak](https://site.je)** — A global platform to discover artists and track upcoming live concerts worldwide.
+* 📍 **[OnToquen](https://gt.tc)** — A live music guide, radar, and interactive map featuring concerts, venues, and local festivals across the Catalan-speaking regions.
+* 📻 **[FreeTuneRadio](https://netlify.app)** — An online global radio experience featuring live stations across all music genres (Pop, Rock, Jazz, Electronic, and more).
+* *...and more experiments in my repositories!*
 
-🌱 What I'm currently working on
+---
 
-• Deepening my knowledge of core web development (HTML, CSS, and JS) to master coding from scratch.
-• Experimenting with new game dev projects and leveling up my multimedia editing skills.
+### 🛠️ Tech Stack & Creative Tools
 
-📫 Connect with me
+**Web & Dev**
+![HTML5](https://shields.io)
+![CSS3](https://shields.io)
+![JavaScript](https://shields.io)
+![AI Assisted](https://shields.io)
 
-• Check out my repositories right here on GitHub or try my live web apps using the links above!
+**Video & Audio Editing**
+* CapCut (PC), OpenShot, Shotcut & Sound Design
+
+---
+
+### 🌱 What I'm currently working on
+
+* Deepening my knowledge of core web development (`HTML`, `CSS`, and `JS`) to master coding from scratch.
+* Experimenting with new game dev ideas and leveling up my multimedia editing skills as a hobby.
+
+---
+
+### 📫 Connect with me
+
+* Feel free to explore my repositories right here on GitHub or try out my live web apps using the links above!
